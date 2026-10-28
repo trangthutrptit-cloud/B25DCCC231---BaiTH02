@@ -69,3 +69,4 @@ src/
 ├── main.tsx                   # Điểm khởi chạy React 19
 └── index.css                  # Toàn bộ mã kiểu dáng CSS & responsive
 ```
+

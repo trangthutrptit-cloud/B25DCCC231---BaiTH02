@@ -40,3 +40,4 @@ export default function Header({ unit, onUnitChange }: HeaderProps) {
     </header>
   );
 }
+

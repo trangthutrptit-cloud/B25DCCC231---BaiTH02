@@ -51,3 +51,4 @@ export default function DailyForecastList({ daily, unit }: DailyForecastListProp
     </section>
   );
 }
+

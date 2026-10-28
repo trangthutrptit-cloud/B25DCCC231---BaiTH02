@@ -33,3 +33,4 @@ export async function fetchCityWeather(
 
   return response.json();
 }
+

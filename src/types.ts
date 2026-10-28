@@ -43,3 +43,4 @@ export interface OpenMeteoResponse {
 }
 
 export type FetchStatus = "idle" | "loading" | "error" | "success";
+
